@@ -1,0 +1,5 @@
+# docker-stacks (murphy-declan7) local ignores
+.DS_Store
+.env.*.local
+.env
+data/
